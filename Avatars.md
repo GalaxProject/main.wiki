@@ -6,5 +6,5 @@ In computing, an avatar is the graphical representation of the user or the user'
 ### Recommended Libraries & Technologies:
 *  More to add here. 
 
-### Examples of Other Software & games:
+### Examples of other software:
 *  More to add here. 
