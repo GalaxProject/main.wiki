@@ -7,7 +7,7 @@ GALAX utilizes gamification, a concept in which video game mechanics such as ach
 # Voice chat & Instant messaging: 
 Users can communicate with each other via text messages in a virtual world with their avatars or voice chat.
 
-# Web video: 
+# Video Streaming: 
 GALAX features streaming video and web broadcasts of news reports.
 
 # Search engine data mining: 
