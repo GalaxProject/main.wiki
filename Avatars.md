@@ -1,9 +1,9 @@
 In computing, an avatar is the graphical representation of the user or the user's alter ego or character. It may take either a three-dimensional form or a two-dimensional form.
 
-### Recommended Structure:
+### Recommended structure:
 *  More to add here. 
 
-### Recommended Libraries & Technologies:
+### Recommended libraries & technologies:
 *  More to add here. 
 
 ### Examples of other software:
