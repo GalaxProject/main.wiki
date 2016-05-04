@@ -1,10 +1,10 @@
 Gamification is the application of game-design elements and game principles in non-game contexts.
 
-### Recommended Structure:
+### Recommended structure:
 *  More to add here. 
 
-### Recommended Libraries & Technologies:
+### Recommended libraries & technologies:
 *  More to add here. 
 
-### Examples of Other Software & games:
+### Examples of other software & games:
 *  More to add here. 
