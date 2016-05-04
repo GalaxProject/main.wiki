@@ -3,8 +3,8 @@ Live video streaming platform that allows customers to broadcast live video cont
 ### Recommended Structure:
 *  More to add here. 
 
-### Recommended Libraries & Technologies:
+### Recommended libraries & technologies:
 *  More to add here. 
 
-### Examples of Other Software & games:
+### Examples of other software:
 *  More to add here. 
