@@ -1,11 +1,11 @@
 * Instant messaging (IM) is a type of online chat which offers real-time text transmission over the Internet
 * Voice chat is a modern form of communication used on the Internet. The means of communicating with voice chat is through any of the messengers
 
-### Recommended Structure:
+### Recommended structure:
 * More to add here.
 
-### Recommended Libraries & Technologies:
+### Recommended libraries & technologies:
 * More to add here.
 
-### Examples of Other Software & games:
+### Examples of other software:
 * More to add here.
