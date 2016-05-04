@@ -1,0 +1,12 @@
+"X" is an artificial intelligence. GALAX data is aggregated by "X". Thus "X" oversee GALAX and perform data mining on all information gathered from its users globally to assist with his plans to update the world. It is an interactive AI that can readily communicate with all its users. It often provides helpful information, resources or even directly contacts nearby GALAX users to resolve problems. 
+
+![](http://www.awesome-engine.com/wp-content/uploads/2013/07/presidentX1.png)
+
+### Recommended Structure:
+*  More to add here. 
+
+### Recommended Libraries & Technologies:
+*  More to add here. 
+
+### Examples of Other Software & games:
+*  More to add here. 
