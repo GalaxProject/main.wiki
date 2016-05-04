@@ -6,6 +6,7 @@
 *  More to add here. 
 
 ### Recommended libraries & technologies:
+* [Jasper Project](https://github.com/jasperproject)
 *  More to add here. 
 
 ### Examples of other software:
