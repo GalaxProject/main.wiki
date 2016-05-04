@@ -17,3 +17,6 @@ It can also be used to search for information from the internet. All of it is ac
 
 # Avatars: 
 Users of GALAX interact online in a way similar to games like The Sims. Users can create and customize avatars with clothes that they design as well as decorate their virtual rooms.
+
+# X
+"X" is an artificial intelligence which manages GALAX and aggregate its data.
