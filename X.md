@@ -10,4 +10,5 @@
 *  More to add here. 
 
 ### Examples of other software:
-*  More to add here. 
+* [Apple Siri](https://en.wikipedia.org/wiki/Siri)
+* [Microsoft Cortana](https://en.wikipedia.org/wiki/Cortana_(software))
