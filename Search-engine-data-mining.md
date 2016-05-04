@@ -3,8 +3,8 @@ This topic is very broad, however, it will focus on optimization search results 
 ### Recommended Structure:
 *  More to add here. 
 
-### Recommended Libraries & Technologies:
+### Recommended libraries & technologies:
 *  More to add here. 
 
-### Examples of Other Software & games:
+### Examples of other software:
 *  More to add here. 
