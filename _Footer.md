@@ -1,0 +1,1 @@
+![](http://vignette2.wikia.nocookie.net/scienceninjateamgatchaman/images/5/5d/GALAX_logo.png/revision/latest/scale-to-width-down/304?cb=20140714231220)
