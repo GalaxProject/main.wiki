@@ -5,6 +5,8 @@
 * More to add here.
 
 ### Recommended libraries & technologies:
+* [Plivo voicechat](https://github.com/plivo/voicechat)
+* [OpenTok (text, voice, video)](https://tokbox.com/)
 * More to add here.
 
 ### Examples of other software:
