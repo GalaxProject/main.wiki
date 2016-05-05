@@ -2,6 +2,9 @@ The approach for this project will focus on performing a lot of functionality ba
 
 The main features are covered here: [GALAX features](https://github.com/GalaxProject/main/wiki/GALAX-Planned-Features) 
 
+### Source management: 
+It probably will make sense to have a separate Github repository for each main feature. Especially that we might decide to use a different language of framework to handle each feature. 
+
 More details about how the project will be structured will be added soon.
 
 
