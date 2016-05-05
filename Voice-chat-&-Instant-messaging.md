@@ -7,6 +7,7 @@
 ### Recommended libraries & technologies:
 * [Plivo voicechat](https://github.com/plivo/voicechat)
 * [OpenTok (text, voice, video)](https://tokbox.com/)
+* [IRC](https://it.wikipedia.org/wiki/Internet_Relay_Chat)
 * More to add here.
 
 ### Examples of other software:
