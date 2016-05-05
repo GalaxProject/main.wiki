@@ -11,7 +11,7 @@ Development will be divided into several phases. Each phase will focus on delive
 * More to add.
 
 ### Phase 2
-* Geo location support.
+* Geolocation support.
 * More to add.
 
 ### Phase 3
