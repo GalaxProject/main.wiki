@@ -49,7 +49,7 @@ Update organization Logo with G logo from GALAX.
 ###Next meeting suggested time is on Saturday at 13:00 UTC
 
 ###Tasks
-1. kristobal to focus on Chat app research
-2. ChorNox to fox on users & social integration research.
+1. kristobal to focus on "chat app" research
+2. ChorNox to focus on users & social integration research.
 
 Add your name if you want to do something specific as well.
