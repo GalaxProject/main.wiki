@@ -5,6 +5,9 @@ The main features are covered here: [GALAX features](https://github.com/GalaxPro
 ### Source management: 
 It probably will make sense to have a separate Github repository for each main feature. Especially that we might decide to use a different language of framework to handle each feature. 
 
+Meetings Logs:
+[May 9 10, 2016 Meeting update](https://github.com/GalaxProject/main/wiki/May-9-10,-2016-Meeting-update)
+
 More details about how the project will be structured will be added soon.
 
 
