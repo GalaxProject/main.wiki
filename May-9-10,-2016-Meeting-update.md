@@ -1,13 +1,13 @@
 ##Agenda
 1. How to organize project's work.
-2. Phase feature selection and planing.
+2. Feature selection and planning.
 
 ##General ideas and discussion points
 1. Build each feature as a set of modules that are connected. So a feature can consist of 1 or more modules. 
-2. Each feature will be have its own repository
+2. Each feature will be having its own repository
 3. Need a good architecture to glue all modules. 
 4. All features and modules should start from an open source project. Research will be done before deciding on a starting point per feature.
-5. Minimize server cost by leveraging other services i.e by using external image & video hosting.
+5. Minimize server cost by leveraging other services, i.e. by using external image & video hosting.
 6. Invite new members and friends if they are interested
 
 ##Current development plan:
@@ -22,7 +22,7 @@
 	* Both private & public rooms or channels.
 
 ###Phase 2:
-1. Events & Tasks (like, when someone asks for help etc)
+1. Events & Tasks (like, when someone asks for help etc.)
 2. Geolocation
 3. Simple search
 4. topics + local targeting
@@ -35,12 +35,12 @@
 2. Machine Learning
 3. Data mining
 4. NLP Natural language processing. 
-5. Todo-list RPG like HabitRPG use as an example to move GALAX to the next level. 
-	* Where you have a character and get points for getting your stuff done. Then you can buy armor, weapons etc for the points
-	*  "help people" part and "play challenges"
-Examples:
-	* https://www.kickstarter.com/projects/lefnire/habitrpg-mobile
-	* https://getbetup.com/
+5. To-do list RPG like HabitRPG use as an example to move GALAX to the next level. 
+    * Where you have a character and get points for getting your stuff done. Then you can buy armor, weapons etc., for the points
+    *  "help people" part and "play challenges"
+    * Examples:
+        1. https://www.kickstarter.com/projects/lefnire/habitrpg-mobile
+        2. https://getbetup.com/
 
 ###Logo
 Update organization Logo with G logo from GALAX.
