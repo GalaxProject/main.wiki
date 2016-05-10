@@ -23,10 +23,10 @@
 
 ###Phase 2:
 1. Events & Tasks (like, when someone asks for help etc)
-2- Geolocation
-3- Simple search
-4- topics + local targeting
-5- Study YikYak & Krack App
+2. Geolocation
+3. Simple search
+4. topics + local targeting
+5. Study YikYak & Krack App
 	* https://play.google.com/store/apps/details?id=com.yik.yak
 	* https://play.google.com/store/apps/details?id=evenet.krack
 
