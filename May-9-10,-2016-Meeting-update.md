@@ -46,7 +46,7 @@ Examples:
 Update organization Logo with G logo from GALAX.
 
 
-###Next meeting suggested time is on Saturday at 14:00 UTC
+###Next meeting suggested time is on Saturday at 13:00 UTC
 
 ###Tasks
 1. kristobal to focus on Chat app research
