@@ -2,7 +2,7 @@
 GALAX is a social networking site and app and is operated and managed by "X".
 
 # GALAX Features:
-## [Avatars](https://github.com/GalaxProject/main/wiki/Avatars)
+## [Avatars & user profiles](https://github.com/GalaxProject/main/wiki/Avatars-&-user-profiles)
 Users of GALAX interact online in a way similar to games like The Sims. Users can create and customize avatars with clothes that they design as well as decorate their virtual rooms.
 
 ## [Gamification](https://github.com/GalaxProject/main/wiki/Gamification)
