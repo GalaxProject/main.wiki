@@ -5,7 +5,7 @@ In computing, an avatar is the graphical representation of the user or the user'
 
 ### Recommended libraries & technologies:
 * [avatars.io](https://www.avatars.io/#libraries)
-* [http://www.yiiframework.com/extension/chybridauth/](Social Login for Twitter, Facebook, LinkedIn etc.)
+* [Social Login for Twitter, Facebook, LinkedIn etc.](http://www.yiiframework.com/extension/chybridauth/)
 
 ### Examples of other software:
 *  More to add here. 
