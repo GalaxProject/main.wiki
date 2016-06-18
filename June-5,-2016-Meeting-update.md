@@ -38,7 +38,7 @@
 2. Profiles that enter a specific geo-location can enable auto subscription so they can follow up with latest news in the neighborhood.
 3. More complex subscription modes can be added later. 
 
-###Next meeting suggested time to be determined through Doodle vote.
+####Next meeting time to be determined through A Doodle vote.
 
 ###Tasks
 1. hackugyo to start writing the initial design documents for chat service.
