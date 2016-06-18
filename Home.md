@@ -7,6 +7,7 @@ It probably will make sense to have a separate Github repository for each main f
 
 Meetings Logs:
 * [May 9 10, 2016 Meeting update](https://github.com/GalaxProject/main/wiki/May-9-10,-2016-Meeting-update)
+* [June 5, 2016 Meeting update](https://github.com/GalaxProject/main/wiki/June-5,-2016-Meeting-update)
 
 More details about how the project will be structured will be added soon.
 
